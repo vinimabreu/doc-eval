@@ -1,0 +1,24 @@
+ACME OFFICE SUPPLY LLC
+482 Harbor Avenue, Suite 12
+Portland, OR 97201
+
+INVOICE
+
+Invoice #: INV-2026-0881
+Invoice date: May 3, 2026
+Due date: June 2, 2026
+PO number: PO-96271
+
+Description                            Qty        Unit      Amount
+Whiteboard markers (box of 12)           4       $9.40      $37.60
+Desk organizer, walnut                   5      $18.20      $91.00
+Toner cartridge, black                   6      $61.00     $366.00
+Stapler, heavy duty                      2      $23.75      $47.50
+Copy paper, A4 (case)                    6      $32.50     $195.00
+
+                                             Subtotal:     $737.10
+                           Discount (repeat customer):     -$50.00
+                                   Sales Tax (8.875%):      $60.98
+                                            TOTAL DUE:     $748.08
+
+Notes: Returns accepted within 30 days with original packaging.

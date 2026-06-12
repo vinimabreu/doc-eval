@@ -1,0 +1,22 @@
+MERIDIAN INDUSTRIAL CO.
+2200 GATEWAY BLVD, GARY, IN 46402
+REMIT TO: P.O. BOX 4471, CHICAGO, IL 60680
+
+INVOICE
+
+INVOICE NO: MI-77216            INVOICE DATE: 03/22/2026
+CUSTOMER PO: PO-2026-5524
+TERMS: NET 30                   SHIP VIA: LTL FREIGHT
+
+ QTY   DESCRIPTION                         UNIT PRICE        AMOUNT
+  14   HYDRAULIC HOSE ASSEMBLY 3/8             $61.40       $859.60
+   3   HEX BOLT KIT, GRADE 8 (100CT)           $38.75       $116.25
+  17   STEEL BRACKET, GALVANIZED 6IN           $14.20       $241.40
+  29   CONVEYOR ROLLER, 24IN                   $96.50     $2,798.50
+
+                                           SUBTOTAL:     $4,015.75
+                                            FREIGHT:       $240.00
+                           TAX: EXEMPT, RESALE CERTIFICATE ON FILE
+                                        BALANCE DUE:     $4,255.75
+
+NOTE: QUOTE Q-2026-105 DATED 05/09/2026 EXPIRES AFTER 90 DAYS.

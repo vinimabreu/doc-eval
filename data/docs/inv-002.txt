@@ -1,0 +1,22 @@
+MERIDIAN INDUSTRIAL CO.
+2200 GATEWAY BLVD, GARY, IN 46402
+REMIT TO: P.O. BOX 4471, CHICAGO, IL 60680
+
+INVOICE
+
+INVOICE NO: MI-72621            INVOICE DATE: 04/03/2026
+CUSTOMER PO: PO-2026-5447       DUE DATE: 05/03/2026
+TERMS: NET 30                   SHIP VIA: LTL FREIGHT
+
+ QTY   DESCRIPTION                         UNIT PRICE        AMOUNT
+  34   HEX BOLT KIT, GRADE 8 (100CT)           $38.75     $1,317.50
+  11   HYDRAULIC HOSE ASSEMBLY 3/8             $61.40       $675.40
+   9   STEEL BRACKET, GALVANIZED 6IN           $14.20       $127.80
+   5   SAFETY GUARD PANEL, MESH               $212.30     $1,061.50
+
+                                           SUBTOTAL:     $3,182.20
+                                            FREIGHT:       $180.00
+                                 SALES TAX (7.000%):       $235.35
+                                        BALANCE DUE:     $3,597.55
+
+NOTE: QUOTE Q-2026-166 DATED 04/04/2026 EXPIRES AFTER 90 DAYS.

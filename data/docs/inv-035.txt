@@ -1,0 +1,20 @@
+Nordwind Logistik GmbH
+Hafenstraße 18
+20457 Hamburg, Deutschland
+USt-IdNr.: DE 284 117 339
+
+RECHNUNG / INVOICE
+
+Rechnungsnummer / Invoice no.: NW-2026-1003
+Rechnungsdatum / Invoice date: 22.03.2026
+Fälligkeitsdatum / Due date: 05.04.2026
+Bestellnummer / PO number: 4543192259
+
+Pos  Beschreibung / Description                     Menge    Einzelpreis         Betrag
+1    Lagerung pro Woche / Storage per week              2      96,00 EUR     192,00 EUR
+2    Luftfracht Zuschlag / Air freight surcharge        2     240,00 EUR     480,00 EUR
+3    Inlandstransport / Inland haulage                  1     410,00 EUR     410,00 EUR
+
+Zwischensumme / Subtotal:        1.082,00 EUR
+USt. 19% / VAT 19%:                205,58 EUR
+GESAMTBETRAG / TOTAL:            1.287,58 EUR

@@ -1,0 +1,22 @@
+ACME OFFICE SUPPLY LLC
+482 Harbor Avenue, Suite 12
+Portland, OR 97201
+
+INVOICE
+
+Invoice #: INV-2026-0607
+Invoice date: April 22, 2026
+Due date: May 22, 2026
+PO number: PO-88577
+
+Description                            Qty        Unit      Amount
+Binder clips, large (box)                5       $4.95      $24.75
+Toner cartridge, black                   2      $61.00     $122.00
+Mailing labels (roll)                    5      $12.85      $64.25
+Whiteboard markers (box of 12)           2       $9.40      $18.80
+
+                                             Subtotal:     $229.80
+                                   Sales Tax (8.875%):      $20.39
+                                            TOTAL DUE:     $250.19
+
+Notes: A 1.5% monthly finance charge applies to past-due balances.

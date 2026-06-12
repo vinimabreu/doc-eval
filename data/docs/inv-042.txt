@@ -1,0 +1,21 @@
+ACME OFFICE SUPPLY LLC
+482 Harbor Avenue, Suite 12
+Portland, OR 97201
+
+INVOICE
+
+Invoice #: INV-2026-0664
+Invoice date: June 26, 2026
+Due date: July 26, 2026
+
+Description                            Qty        Unit      Amount
+Binder clips, large (box)                4       $4.95      $19.80
+Toner cartridge, black                   1      $61.00      $61.00
+Desk organizer, walnut                   3      $18.20      $54.60
+Stapler, heavy duty                      4      $23.75      $95.00
+
+                                             Subtotal:     $230.40
+                                   Sales Tax (8.875%):      $20.45
+                                            TOTAL DUE:     $250.85
+
+Notes: Customer service: (555) 014-2210, Mon-Fri 8am-5pm.

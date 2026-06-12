@@ -1,0 +1,20 @@
+MERIDIAN INDUSTRIAL CO.
+2200 GATEWAY BLVD, GARY, IN 46402
+REMIT TO: P.O. BOX 4471, CHICAGO, IL 60680
+
+INVOICE
+
+INVOICE NO: MI-77519            INVOICE DATE: 06/26/2026
+CUSTOMER PO: PO-2026-5789       DUE DATE: 07/26/2026
+TERMS: NET 30                   SHIP VIA: LTL FREIGHT
+
+ QTY   DESCRIPTION                         UNIT PRICE        AMOUNT
+  27   HYDRAULIC HOSE ASSEMBLY 3/8             $61.40     $1,657.80
+   5   BEARING, SEALED, 2IN BORE              $147.00       $735.00
+
+                                           SUBTOTAL:     $2,392.80
+                                            FREIGHT:       $180.00
+                           TAX: EXEMPT, RESALE CERTIFICATE ON FILE
+                                        BALANCE DUE:     $2,572.80
+
+NOTE: QUOTE Q-2026-194 DATED 04/26/2026 EXPIRES AFTER 90 DAYS.

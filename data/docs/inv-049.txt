@@ -1,0 +1,22 @@
+ACME OFFICE SUPPLY LLC
+482 Harbor Avenue, Suite 12
+Portland, OR 97201
+
+INVOICE
+
+Invoice #: INV-2026-0772
+Invoice date: June 14, 2026
+Terms: Net 30
+PO number: PO-99486
+
+Description                            Qty        Unit      Amount
+Letterhead stock (ream)                  4      $27.30     $109.20
+Mailing labels (roll)                    6      $12.85      $77.10
+Binder clips, large (box)                6       $4.95      $29.70
+Toner cartridge, black                   4      $61.00     $244.00
+
+                                             Subtotal:     $460.00
+                                   Sales Tax (8.875%):      $40.83
+                                            TOTAL DUE:     $500.83
+
+Notes: A 1.5% monthly finance charge applies to past-due balances.

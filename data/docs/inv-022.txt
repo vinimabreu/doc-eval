@@ -1,0 +1,21 @@
+Nordwind Logistik GmbH
+Hafenstraße 18
+20457 Hamburg, Deutschland
+USt-IdNr.: DE 284 117 339
+
+RECHNUNG / INVOICE
+
+Rechnungsnummer / Invoice no.: NW-2026-1936
+Rechnungsdatum / Invoice date: 19.04.2026
+
+Pos  Beschreibung / Description                     Menge    Einzelpreis         Betrag
+1    Zollabfertigung / Customs clearance                3     185,50 EUR     556,50 EUR
+2    Luftfracht Zuschlag / Air freight surcharge        1     240,00 EUR     240,00 EUR
+3    Inlandstransport / Inland haulage                  2     410,00 EUR     820,00 EUR
+4    Lagerung pro Woche / Storage per week              3      96,00 EUR     288,00 EUR
+
+Zwischensumme / Subtotal:        1.904,50 EUR
+USt. 19% / VAT 19%:                361,86 EUR
+GESAMTBETRAG / TOTAL:            2.266,36 EUR
+
+Zahlbar innerhalb von 14 Tagen. / Payable within 14 days.

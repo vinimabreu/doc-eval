@@ -1,0 +1,21 @@
+MERIDIAN INDUSTRIAL CO.
+2200 GATEWAY BLVD, GARY, IN 46402
+REMIT TO: P.O. BOX 4471, CHICAGO, IL 60680
+
+INVOICE
+
+INVOICE NO: MI-72450            INVOICE DATE: 04/26/2026
+CUSTOMER PO: PO-2026-5105       DUE DATE: 05/26/2026
+TERMS: NET 30                   SHIP VIA: LTL FREIGHT
+
+ QTY   DESCRIPTION                         UNIT PRICE        AMOUNT
+   4   HYDRAULIC HOSE ASSEMBLY 3/8             $61.40       $245.60
+  38   BEARING, SEALED, 2IN BORE              $147.00     $5,586.00
+  36   STEEL BRACKET, GALVANIZED 6IN           $14.20       $511.20
+
+                                           SUBTOTAL:     $6,342.80
+                                            FREIGHT:       $315.00
+                                 SALES TAX (7.000%):       $466.05
+                                        BALANCE DUE:     $7,123.85
+
+NOTE: QUOTE Q-2026-161 DATED 05/14/2026 EXPIRES AFTER 90 DAYS.

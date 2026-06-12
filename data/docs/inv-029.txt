@@ -1,0 +1,22 @@
+ACME OFFICE SUPPLY LLC
+482 Harbor Avenue, Suite 12
+Portland, OR 97201
+
+INVOICE
+
+Invoice #: INV-2026-0665
+Invoice date: May 7, 2026
+Terms: Net 30
+PO number: PO-87378
+
+Description                            Qty        Unit      Amount
+Stapler, heavy duty                      2      $23.75      $47.50
+Copy paper, A4 (case)                    6      $32.50     $195.00
+Mailing labels (roll)                    3      $12.85      $38.55
+
+                                             Subtotal:     $281.05
+                           Discount (repeat customer):     -$25.00
+                                   Sales Tax (8.875%):      $22.72
+                                            TOTAL DUE:     $278.77
+
+Notes: Customer service: (555) 014-2210, Mon-Fri 8am-5pm.

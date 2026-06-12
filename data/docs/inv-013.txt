@@ -1,0 +1,21 @@
+MERIDIAN INDUSTRIAL CO.
+2200 GATEWAY BLVD, GARY, IN 46402
+REMIT TO: P.O. BOX 4471, CHICAGO, IL 60680
+
+INVOICE
+
+INVOICE NO: MI-72046            INVOICE DATE: 03/19/2026
+CUSTOMER PO: PO-2026-5103       DUE DATE: 04/18/2026
+TERMS: NET 30                   SHIP VIA: LTL FREIGHT
+
+ QTY   DESCRIPTION                         UNIT PRICE        AMOUNT
+  10   HYDRAULIC HOSE ASSEMBLY 3/8             $61.40       $614.00
+   2   STEEL BRACKET, GALVANIZED 6IN           $14.20        $28.40
+  35   SAFETY GUARD PANEL, MESH               $212.30     $7,430.50
+
+                                           SUBTOTAL:     $8,072.90
+                                            FREIGHT:       $240.00
+                                 SALES TAX (7.000%):       $581.90
+                                        BALANCE DUE:     $8,894.80
+
+NOTE: QUOTE Q-2026-155 DATED 03/14/2026 EXPIRES AFTER 90 DAYS.

@@ -1,0 +1,19 @@
+Nordwind Logistik GmbH
+Hafenstraße 18
+20457 Hamburg, Deutschland
+USt-IdNr.: DE 284 117 339
+
+RECHNUNG / INVOICE
+
+Rechnungsnummer / Invoice no.: NW-2026-1546
+Rechnungsdatum / Invoice date: 11.06.2026
+Fälligkeitsdatum / Due date: 25.06.2026
+Bestellnummer / PO number: 4544999795
+
+Pos  Beschreibung / Description                     Menge    Einzelpreis         Betrag
+1    Zollabfertigung / Customs clearance                1     185,50 EUR     185,50 EUR
+2    Seefracht Container 20ft / Sea freight 20ft        1   1.480,00 EUR   1.480,00 EUR
+
+Zwischensumme / Subtotal:        1.665,50 EUR
+USt. 19% / VAT 19%:                316,45 EUR
+GESAMTBETRAG / TOTAL:            1.981,95 EUR

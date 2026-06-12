@@ -1,0 +1,20 @@
+ACME OFFICE SUPPLY LLC
+482 Harbor Avenue, Suite 12
+Portland, OR 97201
+
+INVOICE
+
+Invoice #: INV-2026-0850
+Invoice date: May 4, 2026
+Due date: June 3, 2026
+PO number: PO-90177
+
+Description                            Qty        Unit      Amount
+Binder clips, large (box)                3       $4.95      $14.85
+Stapler, heavy duty                      5      $23.75     $118.75
+
+                                             Subtotal:     $133.60
+                                   Sales Tax (8.875%):      $11.86
+                                            TOTAL DUE:     $145.46
+
+Notes: Customer service: (555) 014-2210, Mon-Fri 8am-5pm.

@@ -1,0 +1,19 @@
+MERIDIAN INDUSTRIAL CO.
+2200 GATEWAY BLVD, GARY, IN 46402
+REMIT TO: P.O. BOX 4471, CHICAGO, IL 60680
+
+INVOICE
+
+INVOICE NO: MI-77335            INVOICE DATE: 03/22/2026
+CUSTOMER PO: PO-2026-5520       DUE DATE: 04/21/2026
+TERMS: NET 30                   SHIP VIA: LTL FREIGHT
+
+ QTY   DESCRIPTION                         UNIT PRICE        AMOUNT
+  13   STEEL BRACKET, GALVANIZED 6IN           $14.20       $184.60
+  17   HYDRAULIC HOSE ASSEMBLY 3/8             $61.40     $1,043.80
+
+                                           SUBTOTAL:     $1,228.40
+                                 SALES TAX (7.000%):        $85.99
+                                        BALANCE DUE:     $1,314.39
+
+NOTE: QUOTE Q-2026-189 DATED 04/19/2026 EXPIRES AFTER 90 DAYS.

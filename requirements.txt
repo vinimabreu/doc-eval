@@ -1,0 +1,5 @@
+# The corpus, the rules baseline, the scorer, the gate and the whole test
+# suite run on the standard library alone. These are only needed for:
+anthropic>=0.40       # the claude extractor (live runs)
+pytest>=8.0           # the test suite runner
+matplotlib>=3.8       # docs/make_diagram.py

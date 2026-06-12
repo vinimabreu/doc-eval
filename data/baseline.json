@@ -1,0 +1,166 @@
+{
+  "extractor": "rules",
+  "n_docs": 50,
+  "doc_perfect": 45,
+  "doc_perfect_rate": 0.9,
+  "fields": {
+    "invoice_number": {
+      "nullable": false,
+      "correct": 48,
+      "total": 50,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "accuracy": 0.96
+    },
+    "invoice_date": {
+      "nullable": false,
+      "correct": 48,
+      "total": 50,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "accuracy": 0.96
+    },
+    "due_date": {
+      "nullable": true,
+      "correct": 49,
+      "total": 50,
+      "tp": 27,
+      "fp": 0,
+      "fn": 1,
+      "accuracy": 0.98,
+      "precision": 1.0,
+      "recall": 0.9643
+    },
+    "vendor_name": {
+      "nullable": false,
+      "correct": 50,
+      "total": 50,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "accuracy": 1.0
+    },
+    "po_number": {
+      "nullable": true,
+      "correct": 49,
+      "total": 50,
+      "tp": 29,
+      "fp": 0,
+      "fn": 1,
+      "accuracy": 0.98,
+      "precision": 1.0,
+      "recall": 0.9667
+    },
+    "currency": {
+      "nullable": false,
+      "correct": 49,
+      "total": 50,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "accuracy": 0.98
+    },
+    "tax": {
+      "nullable": true,
+      "correct": 49,
+      "total": 50,
+      "tp": 35,
+      "fp": 0,
+      "fn": 1,
+      "accuracy": 0.98,
+      "precision": 1.0,
+      "recall": 0.9722
+    },
+    "total": {
+      "nullable": false,
+      "correct": 48,
+      "total": 50,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "accuracy": 0.96
+    }
+  },
+  "by_template": {
+    "acme": 1.0,
+    "brightside": 1.0,
+    "meridian": 1.0,
+    "nordwind": 1.0,
+    "oneoff": 0.7917
+  },
+  "failures": [
+    {
+      "doc": "inv-007",
+      "template": "oneoff",
+      "field": "invoice_number",
+      "expected": "f-2026-83",
+      "got": null
+    },
+    {
+      "doc": "inv-007",
+      "template": "oneoff",
+      "field": "invoice_date",
+      "expected": "2026-04-05",
+      "got": "2026-05-04"
+    },
+    {
+      "doc": "inv-007",
+      "template": "oneoff",
+      "field": "due_date",
+      "expected": "2026-05-05",
+      "got": null
+    },
+    {
+      "doc": "inv-007",
+      "template": "oneoff",
+      "field": "po_number",
+      "expected": "ar-7741",
+      "got": null
+    },
+    {
+      "doc": "inv-007",
+      "template": "oneoff",
+      "field": "tax",
+      "expected": "450.00",
+      "got": null
+    },
+    {
+      "doc": "inv-007",
+      "template": "oneoff",
+      "field": "total",
+      "expected": "2700.00",
+      "got": "700.00"
+    },
+    {
+      "doc": "inv-025",
+      "template": "oneoff",
+      "field": "currency",
+      "expected": "AUD",
+      "got": "USD"
+    },
+    {
+      "doc": "inv-032",
+      "template": "oneoff",
+      "field": "total",
+      "expected": "4800.00",
+      "got": null
+    },
+    {
+      "doc": "inv-033",
+      "template": "oneoff",
+      "field": "invoice_date",
+      "expected": "2026-06-02",
+      "got": null
+    },
+    {
+      "doc": "inv-047",
+      "template": "oneoff",
+      "field": "invoice_number",
+      "expected": "88301124",
+      "got": null
+    }
+  ],
+  "errors": {}
+}

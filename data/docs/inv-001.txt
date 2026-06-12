@@ -1,0 +1,21 @@
+MERIDIAN INDUSTRIAL CO.
+2200 GATEWAY BLVD, GARY, IN 46402
+REMIT TO: P.O. BOX 4471, CHICAGO, IL 60680
+
+INVOICE
+
+INVOICE NO: MI-76987            INVOICE DATE: 05/17/2026
+CUSTOMER PO: PO-2026-5268       DUE DATE: 06/16/2026
+TERMS: NET 30                   SHIP VIA: LTL FREIGHT
+
+ QTY   DESCRIPTION                         UNIT PRICE        AMOUNT
+  20   BEARING, SEALED, 2IN BORE              $147.00     $2,940.00
+  19   SAFETY GUARD PANEL, MESH               $212.30     $4,033.70
+  15   HYDRAULIC HOSE ASSEMBLY 3/8             $61.40       $921.00
+
+                                           SUBTOTAL:     $7,894.70
+                                            FREIGHT:       $315.00
+                                 SALES TAX (7.000%):       $574.68
+                                        BALANCE DUE:     $8,784.38
+
+NOTE: QUOTE Q-2026-106 DATED 03/11/2026 EXPIRES AFTER 90 DAYS.

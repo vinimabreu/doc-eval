@@ -1,0 +1,20 @@
+ACME OFFICE SUPPLY LLC
+482 Harbor Avenue, Suite 12
+Portland, OR 97201
+
+INVOICE
+
+Invoice #: INV-2026-0444
+Invoice date: May 22, 2026
+Due date: June 21, 2026
+
+Description                            Qty        Unit      Amount
+Desk organizer, walnut                   5      $18.20      $91.00
+Toner cartridge, black                   6      $61.00     $366.00
+
+                                             Subtotal:     $457.00
+                           Discount (repeat customer):     -$25.00
+                                   Sales Tax (8.875%):      $38.34
+                                            TOTAL DUE:     $470.34
+
+Notes: Returns accepted within 30 days with original packaging.

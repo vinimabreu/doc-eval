@@ -1,0 +1,652 @@
+{
+  "inv-001": {
+    "template": "meridian",
+    "fields": {
+      "invoice_number": "MI-76987",
+      "invoice_date": "2026-05-17",
+      "due_date": "2026-06-16",
+      "vendor_name": "MERIDIAN INDUSTRIAL CO.",
+      "po_number": "PO-2026-5268",
+      "currency": "USD",
+      "tax": "574.68",
+      "total": "8784.38"
+    }
+  },
+  "inv-002": {
+    "template": "meridian",
+    "fields": {
+      "invoice_number": "MI-72621",
+      "invoice_date": "2026-04-03",
+      "due_date": "2026-05-03",
+      "vendor_name": "MERIDIAN INDUSTRIAL CO.",
+      "po_number": "PO-2026-5447",
+      "currency": "USD",
+      "tax": "235.35",
+      "total": "3597.55"
+    }
+  },
+  "inv-003": {
+    "template": "meridian",
+    "fields": {
+      "invoice_number": "MI-76929",
+      "invoice_date": "2026-04-03",
+      "due_date": "2026-05-03",
+      "vendor_name": "MERIDIAN INDUSTRIAL CO.",
+      "po_number": "PO-2026-5017",
+      "currency": "USD",
+      "tax": "826.08",
+      "total": "12627.28"
+    }
+  },
+  "inv-004": {
+    "template": "acme",
+    "fields": {
+      "invoice_number": "INV-2026-0881",
+      "invoice_date": "2026-05-03",
+      "due_date": "2026-06-02",
+      "vendor_name": "ACME OFFICE SUPPLY LLC",
+      "po_number": "PO-96271",
+      "currency": "USD",
+      "tax": "60.98",
+      "total": "748.08"
+    }
+  },
+  "inv-005": {
+    "template": "meridian",
+    "fields": {
+      "invoice_number": "MI-75935",
+      "invoice_date": "2026-05-14",
+      "due_date": "2026-06-13",
+      "vendor_name": "MERIDIAN INDUSTRIAL CO.",
+      "po_number": "PO-2026-5109",
+      "currency": "USD",
+      "tax": null,
+      "total": "8532.40"
+    }
+  },
+  "inv-006": {
+    "template": "nordwind",
+    "fields": {
+      "invoice_number": "NW-2026-1183",
+      "invoice_date": "2026-04-04",
+      "due_date": "2026-04-18",
+      "vendor_name": "Nordwind Logistik GmbH",
+      "po_number": "4520826923",
+      "currency": "EUR",
+      "tax": "1132.02",
+      "total": "7090.02"
+    }
+  },
+  "inv-007": {
+    "template": "oneoff",
+    "fields": {
+      "invoice_number": "F-2026-83",
+      "invoice_date": "2026-04-05",
+      "due_date": "2026-05-05",
+      "vendor_name": "Atelier Roux SARL",
+      "po_number": "AR-7741",
+      "currency": "EUR",
+      "tax": "450.00",
+      "total": "2700.00"
+    }
+  },
+  "inv-008": {
+    "template": "brightside",
+    "fields": {
+      "invoice_number": "0048",
+      "invoice_date": "2026-04-07",
+      "due_date": null,
+      "vendor_name": "Brightside Studio",
+      "po_number": null,
+      "currency": "GBP",
+      "tax": null,
+      "total": "450.00"
+    }
+  },
+  "inv-009": {
+    "template": "oneoff",
+    "fields": {
+      "invoice_number": "CP-558820",
+      "invoice_date": "2026-05-03",
+      "due_date": null,
+      "vendor_name": "Cloudpine Inc.",
+      "po_number": null,
+      "currency": "USD",
+      "tax": null,
+      "total": "59.00"
+    }
+  },
+  "inv-010": {
+    "template": "nordwind",
+    "fields": {
+      "invoice_number": "NW-2026-1913",
+      "invoice_date": "2026-05-09",
+      "due_date": "2026-05-23",
+      "vendor_name": "Nordwind Logistik GmbH",
+      "po_number": "4567336131",
+      "currency": "EUR",
+      "tax": "640.30",
+      "total": "4010.30"
+    }
+  },
+  "inv-011": {
+    "template": "brightside",
+    "fields": {
+      "invoice_number": "0099",
+      "invoice_date": "2026-06-11",
+      "due_date": null,
+      "vendor_name": "Brightside Studio",
+      "po_number": null,
+      "currency": "GBP",
+      "tax": null,
+      "total": "540.00"
+    }
+  },
+  "inv-012": {
+    "template": "acme",
+    "fields": {
+      "invoice_number": "INV-2026-0553",
+      "invoice_date": "2026-03-19",
+      "due_date": null,
+      "vendor_name": "ACME OFFICE SUPPLY LLC",
+      "po_number": "PO-88652",
+      "currency": "USD",
+      "tax": "47.61",
+      "total": "584.01"
+    }
+  },
+  "inv-013": {
+    "template": "meridian",
+    "fields": {
+      "invoice_number": "MI-72046",
+      "invoice_date": "2026-03-19",
+      "due_date": "2026-04-18",
+      "vendor_name": "MERIDIAN INDUSTRIAL CO.",
+      "po_number": "PO-2026-5103",
+      "currency": "USD",
+      "tax": "581.90",
+      "total": "8894.80"
+    }
+  },
+  "inv-014": {
+    "template": "brightside",
+    "fields": {
+      "invoice_number": "0064",
+      "invoice_date": "2026-03-09",
+      "due_date": null,
+      "vendor_name": "Brightside Studio",
+      "po_number": null,
+      "currency": "GBP",
+      "tax": null,
+      "total": "1050.00"
+    }
+  },
+  "inv-015": {
+    "template": "meridian",
+    "fields": {
+      "invoice_number": "MI-78057",
+      "invoice_date": "2026-06-22",
+      "due_date": "2026-07-22",
+      "vendor_name": "MERIDIAN INDUSTRIAL CO.",
+      "po_number": "PO-2026-5157",
+      "currency": "USD",
+      "tax": "595.78",
+      "total": "9106.88"
+    }
+  },
+  "inv-016": {
+    "template": "acme",
+    "fields": {
+      "invoice_number": "INV-2026-0767",
+      "invoice_date": "2026-05-07",
+      "due_date": "2026-06-06",
+      "vendor_name": "ACME OFFICE SUPPLY LLC",
+      "po_number": "PO-98195",
+      "currency": "USD",
+      "tax": "22.49",
+      "total": "275.89"
+    }
+  },
+  "inv-017": {
+    "template": "acme",
+    "fields": {
+      "invoice_number": "INV-2026-0657",
+      "invoice_date": "2026-05-09",
+      "due_date": null,
+      "vendor_name": "ACME OFFICE SUPPLY LLC",
+      "po_number": "PO-97050",
+      "currency": "USD",
+      "tax": "12.17",
+      "total": "149.27"
+    }
+  },
+  "inv-018": {
+    "template": "nordwind",
+    "fields": {
+      "invoice_number": "NW-2026-1744",
+      "invoice_date": "2026-03-04",
+      "due_date": "2026-03-18",
+      "vendor_name": "Nordwind Logistik GmbH",
+      "po_number": "4522204750",
+      "currency": "EUR",
+      "tax": "297.26",
+      "total": "1861.76"
+    }
+  },
+  "inv-019": {
+    "template": "meridian",
+    "fields": {
+      "invoice_number": "MI-77335",
+      "invoice_date": "2026-03-22",
+      "due_date": "2026-04-21",
+      "vendor_name": "MERIDIAN INDUSTRIAL CO.",
+      "po_number": "PO-2026-5520",
+      "currency": "USD",
+      "tax": "85.99",
+      "total": "1314.39"
+    }
+  },
+  "inv-020": {
+    "template": "brightside",
+    "fields": {
+      "invoice_number": "0075",
+      "invoice_date": "2026-05-03",
+      "due_date": "2026-05-17",
+      "vendor_name": "Brightside Studio",
+      "po_number": null,
+      "currency": "GBP",
+      "tax": null,
+      "total": "540.00"
+    }
+  },
+  "inv-021": {
+    "template": "brightside",
+    "fields": {
+      "invoice_number": "0091",
+      "invoice_date": "2026-06-04",
+      "due_date": null,
+      "vendor_name": "Brightside Studio",
+      "po_number": null,
+      "currency": "GBP",
+      "tax": null,
+      "total": "1230.00"
+    }
+  },
+  "inv-022": {
+    "template": "nordwind",
+    "fields": {
+      "invoice_number": "NW-2026-1936",
+      "invoice_date": "2026-04-19",
+      "due_date": null,
+      "vendor_name": "Nordwind Logistik GmbH",
+      "po_number": null,
+      "currency": "EUR",
+      "tax": "361.86",
+      "total": "2266.36"
+    }
+  },
+  "inv-023": {
+    "template": "acme",
+    "fields": {
+      "invoice_number": "INV-2026-0607",
+      "invoice_date": "2026-04-22",
+      "due_date": "2026-05-22",
+      "vendor_name": "ACME OFFICE SUPPLY LLC",
+      "po_number": "PO-88577",
+      "currency": "USD",
+      "tax": "20.39",
+      "total": "250.19"
+    }
+  },
+  "inv-024": {
+    "template": "nordwind",
+    "fields": {
+      "invoice_number": "NW-2026-1199",
+      "invoice_date": "2026-06-26",
+      "due_date": "2026-07-10",
+      "vendor_name": "Nordwind Logistik GmbH",
+      "po_number": "4516972101",
+      "currency": "EUR",
+      "tax": "324.90",
+      "total": "2034.90"
+    }
+  },
+  "inv-025": {
+    "template": "oneoff",
+    "fields": {
+      "invoice_number": "SCT-3308",
+      "invoice_date": "2026-05-14",
+      "due_date": null,
+      "vendor_name": "Southern Cross Tooling Pty Ltd",
+      "po_number": "WO-2210",
+      "currency": "AUD",
+      "tax": "118.00",
+      "total": "1298.00"
+    }
+  },
+  "inv-026": {
+    "template": "acme",
+    "fields": {
+      "invoice_number": "INV-2026-0850",
+      "invoice_date": "2026-05-04",
+      "due_date": "2026-06-03",
+      "vendor_name": "ACME OFFICE SUPPLY LLC",
+      "po_number": "PO-90177",
+      "currency": "USD",
+      "tax": "11.86",
+      "total": "145.46"
+    }
+  },
+  "inv-027": {
+    "template": "nordwind",
+    "fields": {
+      "invoice_number": "NW-2026-1438",
+      "invoice_date": "2026-05-09",
+      "due_date": "2026-05-23",
+      "vendor_name": "Nordwind Logistik GmbH",
+      "po_number": null,
+      "currency": "EUR",
+      "tax": "668.14",
+      "total": "4184.64"
+    }
+  },
+  "inv-028": {
+    "template": "nordwind",
+    "fields": {
+      "invoice_number": "NW-2026-1472",
+      "invoice_date": "2026-06-09",
+      "due_date": null,
+      "vendor_name": "Nordwind Logistik GmbH",
+      "po_number": null,
+      "currency": "EUR",
+      "tax": "796.10",
+      "total": "4986.10"
+    }
+  },
+  "inv-029": {
+    "template": "acme",
+    "fields": {
+      "invoice_number": "INV-2026-0665",
+      "invoice_date": "2026-05-07",
+      "due_date": null,
+      "vendor_name": "ACME OFFICE SUPPLY LLC",
+      "po_number": "PO-87378",
+      "currency": "USD",
+      "tax": "22.72",
+      "total": "278.77"
+    }
+  },
+  "inv-030": {
+    "template": "nordwind",
+    "fields": {
+      "invoice_number": "NW-2026-1546",
+      "invoice_date": "2026-06-11",
+      "due_date": "2026-06-25",
+      "vendor_name": "Nordwind Logistik GmbH",
+      "po_number": "4544999795",
+      "currency": "EUR",
+      "tax": "316.45",
+      "total": "1981.95"
+    }
+  },
+  "inv-031": {
+    "template": "nordwind",
+    "fields": {
+      "invoice_number": "NW-2026-1707",
+      "invoice_date": "2026-06-03",
+      "due_date": null,
+      "vendor_name": "Nordwind Logistik GmbH",
+      "po_number": "4529248563",
+      "currency": "EUR",
+      "tax": "320.44",
+      "total": "2006.94"
+    }
+  },
+  "inv-032": {
+    "template": "oneoff",
+    "fields": {
+      "invoice_number": "GA/2026/019",
+      "invoice_date": "2026-05-14",
+      "due_date": null,
+      "vendor_name": "Greywell Associates LLP",
+      "po_number": null,
+      "currency": "GBP",
+      "tax": "800.00",
+      "total": "4800.00"
+    }
+  },
+  "inv-033": {
+    "template": "oneoff",
+    "fields": {
+      "invoice_number": "27",
+      "invoice_date": "2026-06-02",
+      "due_date": null,
+      "vendor_name": "J. Alvarez Roofing",
+      "po_number": null,
+      "currency": "USD",
+      "tax": null,
+      "total": "743.50"
+    }
+  },
+  "inv-034": {
+    "template": "acme",
+    "fields": {
+      "invoice_number": "INV-2026-0446",
+      "invoice_date": "2026-03-11",
+      "due_date": "2026-04-10",
+      "vendor_name": "ACME OFFICE SUPPLY LLC",
+      "po_number": "PO-98174",
+      "currency": "USD",
+      "tax": "14.75",
+      "total": "180.95"
+    }
+  },
+  "inv-035": {
+    "template": "nordwind",
+    "fields": {
+      "invoice_number": "NW-2026-1003",
+      "invoice_date": "2026-03-22",
+      "due_date": "2026-04-05",
+      "vendor_name": "Nordwind Logistik GmbH",
+      "po_number": "4543192259",
+      "currency": "EUR",
+      "tax": "205.58",
+      "total": "1287.58"
+    }
+  },
+  "inv-036": {
+    "template": "acme",
+    "fields": {
+      "invoice_number": "INV-2026-0534",
+      "invoice_date": "2026-03-17",
+      "due_date": null,
+      "vendor_name": "ACME OFFICE SUPPLY LLC",
+      "po_number": null,
+      "currency": "USD",
+      "tax": "59.41",
+      "total": "728.81"
+    }
+  },
+  "inv-037": {
+    "template": "meridian",
+    "fields": {
+      "invoice_number": "MI-72450",
+      "invoice_date": "2026-04-26",
+      "due_date": "2026-05-26",
+      "vendor_name": "MERIDIAN INDUSTRIAL CO.",
+      "po_number": "PO-2026-5105",
+      "currency": "USD",
+      "tax": "466.05",
+      "total": "7123.85"
+    }
+  },
+  "inv-038": {
+    "template": "acme",
+    "fields": {
+      "invoice_number": "INV-2026-0715",
+      "invoice_date": "2026-05-26",
+      "due_date": "2026-06-25",
+      "vendor_name": "ACME OFFICE SUPPLY LLC",
+      "po_number": "PO-84203",
+      "currency": "USD",
+      "tax": "10.63",
+      "total": "130.43"
+    }
+  },
+  "inv-039": {
+    "template": "acme",
+    "fields": {
+      "invoice_number": "INV-2026-0682",
+      "invoice_date": "2026-04-04",
+      "due_date": null,
+      "vendor_name": "ACME OFFICE SUPPLY LLC",
+      "po_number": null,
+      "currency": "USD",
+      "tax": "35.44",
+      "total": "434.74"
+    }
+  },
+  "inv-040": {
+    "template": "meridian",
+    "fields": {
+      "invoice_number": "MI-77216",
+      "invoice_date": "2026-03-22",
+      "due_date": null,
+      "vendor_name": "MERIDIAN INDUSTRIAL CO.",
+      "po_number": "PO-2026-5524",
+      "currency": "USD",
+      "tax": null,
+      "total": "4255.75"
+    }
+  },
+  "inv-041": {
+    "template": "meridian",
+    "fields": {
+      "invoice_number": "MI-77519",
+      "invoice_date": "2026-06-26",
+      "due_date": "2026-07-26",
+      "vendor_name": "MERIDIAN INDUSTRIAL CO.",
+      "po_number": "PO-2026-5789",
+      "currency": "USD",
+      "tax": null,
+      "total": "2572.80"
+    }
+  },
+  "inv-042": {
+    "template": "acme",
+    "fields": {
+      "invoice_number": "INV-2026-0664",
+      "invoice_date": "2026-06-26",
+      "due_date": "2026-07-26",
+      "vendor_name": "ACME OFFICE SUPPLY LLC",
+      "po_number": null,
+      "currency": "USD",
+      "tax": "20.45",
+      "total": "250.85"
+    }
+  },
+  "inv-043": {
+    "template": "brightside",
+    "fields": {
+      "invoice_number": "0081",
+      "invoice_date": "2026-04-04",
+      "due_date": null,
+      "vendor_name": "Brightside Studio",
+      "po_number": null,
+      "currency": "GBP",
+      "tax": null,
+      "total": "1570.00"
+    }
+  },
+  "inv-044": {
+    "template": "brightside",
+    "fields": {
+      "invoice_number": "0053",
+      "invoice_date": "2026-03-07",
+      "due_date": null,
+      "vendor_name": "Brightside Studio",
+      "po_number": null,
+      "currency": "GBP",
+      "tax": null,
+      "total": "700.00"
+    }
+  },
+  "inv-045": {
+    "template": "nordwind",
+    "fields": {
+      "invoice_number": "NW-2026-1297",
+      "invoice_date": "2026-03-04",
+      "due_date": "2026-03-18",
+      "vendor_name": "Nordwind Logistik GmbH",
+      "po_number": "4562034801",
+      "currency": "EUR",
+      "tax": "651.13",
+      "total": "4078.13"
+    }
+  },
+  "inv-046": {
+    "template": "acme",
+    "fields": {
+      "invoice_number": "INV-2026-0444",
+      "invoice_date": "2026-05-22",
+      "due_date": "2026-06-21",
+      "vendor_name": "ACME OFFICE SUPPLY LLC",
+      "po_number": null,
+      "currency": "USD",
+      "tax": "38.34",
+      "total": "470.34"
+    }
+  },
+  "inv-047": {
+    "template": "oneoff",
+    "fields": {
+      "invoice_number": "88301124",
+      "invoice_date": "2026-05-03",
+      "due_date": "2026-05-24",
+      "vendor_name": "Lakeshore Power & Light",
+      "po_number": null,
+      "currency": "USD",
+      "tax": "18.12",
+      "total": "214.37"
+    }
+  },
+  "inv-048": {
+    "template": "brightside",
+    "fields": {
+      "invoice_number": "0079",
+      "invoice_date": "2026-03-19",
+      "due_date": null,
+      "vendor_name": "Brightside Studio",
+      "po_number": null,
+      "currency": "GBP",
+      "tax": null,
+      "total": "990.00"
+    }
+  },
+  "inv-049": {
+    "template": "acme",
+    "fields": {
+      "invoice_number": "INV-2026-0772",
+      "invoice_date": "2026-06-14",
+      "due_date": null,
+      "vendor_name": "ACME OFFICE SUPPLY LLC",
+      "po_number": "PO-99486",
+      "currency": "USD",
+      "tax": "40.83",
+      "total": "500.83"
+    }
+  },
+  "inv-050": {
+    "template": "brightside",
+    "fields": {
+      "invoice_number": "0066",
+      "invoice_date": "2026-06-26",
+      "due_date": null,
+      "vendor_name": "Brightside Studio",
+      "po_number": null,
+      "currency": "GBP",
+      "tax": null,
+      "total": "600.00"
+    }
+  }
+}
