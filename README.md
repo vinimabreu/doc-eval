@@ -9,6 +9,8 @@ prompt change make anything worse?** This project is the missing harness:
 a corpus with exact ground truth, a scorer that measures each field
 honestly, and a gate that blocks a release when any metric regresses.
 
+![Fifty synthetic invoices across five layouts are scored field by field, then a candidate that raised the headline number is blocked by the gate because the due-date field quietly regressed.](docs/doc-eval.gif)
+
 ![architecture](docs/architecture.png)
 
 ## What is in the box
